@@ -1,0 +1,4 @@
+Find all the solutions of the following equation:
+$$
+x^4 - 4x^3 + 6x^2 - 4x + 1 = 0
+$$

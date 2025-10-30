@@ -1,0 +1,1 @@
+A fair coin is tossed three times. What is the probability that exactly two heads occur, given that at least one head appears?
